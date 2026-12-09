@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Travel Plan</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <h1>Plan Your Visit to Mohenjo-daro</h1>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="visit.html">Visit</a>
+        <a href="plan.html">Plan</a>
+    </nav>
+
+    <h2>Travel Planning Form</h2>
+
+    <form>
+
+        <label>Full Name:</label><br>
+        <input type="text" name="fullname"
+        placeholder="Enter your full name"
+        required autofocus>
+
+        <br><br>
+
+        <label>Email:</label><br>
+        <input type="email" name="email" required>
+
+        <br><br>
+
+        <label>Mobile Number:</label><br>
+        <input type="tel" name="mobile"
+        pattern="03[0-9]{9}"
+        title="Enter 11 digits starting with 03"
+        required>
+
+        <br><br>
+
+        <label>Departure City:</label><br>
+        <input type="text" name="city" list="cities">
+
+        <datalist id="cities">
+            <option value="Lahore">
+            <option value="Karachi">
+            <option value="Islamabad">
+            <option value="Multan">
+            <option value="Peshawar">
+            <option value="Quetta">
+        </datalist>
+
+        <br><br>
+
+        <label>Number of Travellers:</label><br>
+        <input type="number" name="travellers"
+        min="1" max="12" value="1">
+
+        <br><br>
+
+        <label>Arrival Date:</label><br>
+        <input type="date" name="date"
+        min="2026-12-09" required>
+
+        <br><br>
+
+        <label>Arrival Time:</label><br>
+        <input type="time" name="time">
+
+        <br><br>
+
+        <label>Trip Type:</label><br>
+        <input type="radio" name="trip" value="Solo" checked> Solo
+        <input type="radio" name="trip" value="Family"> Family
+        <input type="radio" name="trip" value="Friends"> Friends
+
+        <br><br>
+
+        <label>Transport:</label><br>
+        <select name="transport">
+
+            <optgroup label="By Road">
+                <option value="Bus" selected>Bus</option>
+                <option value="Car">Car</option>
+            </optgroup>
+
+            <optgroup label="By Air or Rail">
+                <option value="Airplane">Airplane</option>
+                <option value="Train">Train</option>
+            </optgroup>
+
+        </select>
+
+        <br><br>
+
+        <label>Activities:</label><br>
+        <input type="checkbox" name="activities" value="Photography"> Photography
+        <br>
+        <input type="checkbox" name="activities" value="Hiking"> Hiking
+        <br>
+        <input type="checkbox" name="activities" value="Food Tour"> Food Tour
+        <br>
+        <input type="checkbox" name="activities" value="History Walk"> History Walk
+
+        <br><br>
+
+        <label>Budget Per Person:</label><br>
+        <input type="range" name="budget"
+        min="5000" max="100000"
+        step="5000" value="30000">
+
+        <br><br>
+
+        <label>Special Requests:</label><br>
+        <textarea name="requests" rows="4"
+        cols="30" maxlength="250"
+        placeholder="Enter your requests"></textarea>
+
+        <br><br>
+
+        <input type="checkbox" name="agreement" required>
+        I agree to be contacted.
+
+        <br><br>
+
+        <button type="submit">Send Plan</button>
+
+    </form>
+
+</body>
+</html>
